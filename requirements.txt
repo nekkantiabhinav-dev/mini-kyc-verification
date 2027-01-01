@@ -1,0 +1,7 @@
+Django==6.1.4
+djangorestframework
+psycopg[binary]
+Pillow
+pytesseract
+opencv-contrib-python
+numpy
